@@ -27,7 +27,7 @@ This GitHub Action scrapes your most followed followers and displays them in a d
 | <img src='https://avatars.githubusercontent.com/u/138178621?v=4' width='30' height='30'> | [itszubariel](https://github.com/itszubariel) | 13 |
 | <img src='https://avatars.githubusercontent.com/u/69405844?v=4' width='30' height='30'> | [James51332](https://github.com/James51332) | 12 |
 
-*Last updated: 2026-12-20 02:47:33 UTC*
+*Last updated: 2026-12-21 03:01:53 UTC*
 <!-- FOLLOWERS_LIST_END -->
 Psst, if you follow me you can end up on here! ^-^
 
