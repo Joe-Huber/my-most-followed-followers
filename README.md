@@ -22,12 +22,12 @@ This GitHub Action scrapes your most followed followers and displays them in a d
 | Profile | Name | Followers |
 |---|---|---|
 | <img src='https://avatars.githubusercontent.com/u/43516554?v=4' width='30' height='30'> | [standardgalactic](https://github.com/standardgalactic) | 34700 |
-| <img src='https://avatars.githubusercontent.com/u/39780?v=4' width='30' height='30'> | [WildGenie](https://github.com/WildGenie) | 884 |
+| <img src='https://avatars.githubusercontent.com/u/39780?v=4' width='30' height='30'> | [WildGenie](https://github.com/WildGenie) | 885 |
 | <img src='https://avatars.githubusercontent.com/u/60829394?v=4' width='30' height='30'> | [Atri7](https://github.com/Atri7) | 16 |
 | <img src='https://avatars.githubusercontent.com/u/138178621?v=4' width='30' height='30'> | [itszubariel](https://github.com/itszubariel) | 13 |
 | <img src='https://avatars.githubusercontent.com/u/69405844?v=4' width='30' height='30'> | [James51332](https://github.com/James51332) | 12 |
 
-*Last updated: 2026-12-24 04:01:54 UTC*
+*Last updated: 2026-12-25 03:49:11 UTC*
 <!-- FOLLOWERS_LIST_END -->
 Psst, if you follow me you can end up on here! ^-^
 
